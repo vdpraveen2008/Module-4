@@ -42,6 +42,7 @@ print("Sorted by values:", sorted_by_values)
 ~~~
 
 ## Sample Output
+<img width="825" height="158" alt="750335430-6306e22c-71fe-4f57-be11-d50f4deec439" src="https://github.com/user-attachments/assets/c4c6f8b7-4d61-470d-99d6-7bed2b2ae984" />
 
 ## Result
 
